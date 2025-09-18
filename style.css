@@ -1,0 +1,26 @@
+cool{
+    width:80%;
+    background-color:white;
+    display:flex;
+    container:hover;
+}
+
+img{
+    border-radius:8px;
+}
+
+body{
+    background-color:rgb(208, 255, 225);
+}
+
+h1{
+    font-family: "Courier New";
+    font-size:50px;
+    font-color:rgb(19, 151, 19);
+}
+
+p{
+    font-family:"Courier New";
+    font-size:25px;
+    font-color:rgb(66, 89, 48);
+}
